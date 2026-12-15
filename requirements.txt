@@ -3,3 +3,4 @@ httpx>=0.25.0
 pycryptodome>=3.20.0
 protobuf-decoder>=0.4.0
 requests
+protobuf

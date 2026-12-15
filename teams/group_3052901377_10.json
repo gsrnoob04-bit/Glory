@@ -1,0 +1,21 @@
+{
+  "clan_id": "3052901377",
+  "region": "IND",
+  "group_id": "3052901377_10",
+  "created_at": 1797225514.013589,
+  "accounts": [
+    {
+      "uid": "8565888585",
+      "password": "FDEF4F5B841452F7D1FA5494F753097B5118FD45C9FCFD8E1738E347D94CABBF",
+      "account_id": "19425955269",
+      "nickname": "STAR_C4HFL",
+      "jwt_token": "eyJhbGciOiJIUzI1NiIsInN2ciI6IjMiLCJ0eXAiOiJKV1QifQ.eyJhY2NvdW50X2lkIjoxOTQyNTk1NTI2OSwibmlja25hbWUiOiJZakYwYW1aN1Z5c2tkQT09Iiwibm90aV9yZWdpb24iOiJJTkQiLCJsb2NrX3JlZ2lvbiI6IklORCIsImV4dGVybmFsX2lkIjoiMDVhMTE5YTdjYWZkZjk0MzliOTQ4NWQ1YzUxODM4YTEiLCJleHRlcm5hbF90eXBlIjo0LCJwbGF0X2lkIjoxLCJjbGllbnRfdmVyc2lvbiI6IjIuMTMzLjIxIiwiY2xpZW50X3ZlcnNpb25fY29kZSI6IjIwMTkxMTg1MjciLCJlbXVsYXRvcl9zY29yZSI6MCwiaXNfZW11bGF0b3IiOmZhbHNlLCJjb3VudHJ5X2NvZGUiOiJJTiIsImV4dGVybmFsX3VpZCI6ODU2NTg4ODU4NSwicmVnX2F2YXRhciI6MTAyMDAwMDA3LCJzb3VyY2UiOjAsImxvY2tfcmVnaW9uX3RpbWUiOjAsImNsaWVudF90eXBlIjoyLCJzaWduYXR1cmVfbWQ1IjoiMWFjNGI4MGVjZjA0NzhhNDQyMDNiZjhmYWM2MTIwZjUiLCJ1c2luZ192ZXJzaW9uIjoyLCJyZWxlYXNlX2NoYW5uZWwiOiJhbmRyb2lkX21heCIsInJlbGVhc2VfdmVyc2lvbiI6Ik9CNTUiLCJleHAiOjE3OTcyNTQzMTB9.0KIHm6LZK41ORAs3HTtgDvTaG2arR_vPFiO0Qb7xu8Q",
+      "server_url": "https://clientbp.freefireind.in",
+      "functional_addrs": "202.181.79.204:39699",
+      "informational_addrs": "202.181.79.9:39801",
+      "server_time": 1797225510,
+      "aes_ak": "b521851befdfe3ff5242253842320305",
+      "iv_i": "8419f615ffedf3fa7402251041310104"
+    }
+  ]
+}

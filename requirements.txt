@@ -2,5 +2,8 @@ aiohttp>=3.9.0
 httpx>=0.25.0
 pycryptodome>=3.20.0
 protobuf-decoder>=0.4.0
+protobuf>=7.35.1
 requests
-protobuf
+urllib3>=2.0.0
+uvloop>=0.19.0
+google-play-scraper
